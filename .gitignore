@@ -1,5 +1,5 @@
 # Hide sensitive credentials
-.streamlit/secrets.toml.example
+.streamlit/secrets.toml
 
 # Other files to exclude
 .env
