@@ -1,0 +1,8 @@
+# Hide sensitive credentials
+.streamlit/secrets.toml
+
+# Other files to exclude
+.env
+.venv/
+__pycache__/
+*.pyc
